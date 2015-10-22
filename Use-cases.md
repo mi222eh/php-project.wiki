@@ -15,7 +15,7 @@ Main scenario
 
 # UC 2 register
 
-## Login
+## Register
 Main scenario
 
 * User goes to register
