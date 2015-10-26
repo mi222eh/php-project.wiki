@@ -12,7 +12,7 @@ Navigation to site.
 
 # Test case 1.2 Navigation to register
 
-Register form
+Show register form
 
 ## Input
 
@@ -39,6 +39,8 @@ Cannot register with empty fields
 
 # Test case 1.4 Register with passwords not matching
 
+Passwords has to be matching
+
 ## Input
 
 * Test case 1.2
@@ -52,6 +54,8 @@ Cannot register with empty fields
 * The name is filled in
 
 # Test case 1.5 Register new user
+
+Registering a new user
 
 ## Input
 
@@ -68,6 +72,8 @@ Cannot register with empty fields
 
 # Test case 1.6 Login
 
+Login with valid information
+
 ## Input
 
 * Test case 1.1
@@ -82,6 +88,8 @@ Cannot register with empty fields
 
 # Test case 1.7 Show create new task
 
+Show create new task form
+
 ## Input
 
 * Test case 1.6
@@ -93,6 +101,8 @@ Cannot register with empty fields
 
 # Test case 1.8 Create a new task with empty fields
 
+Cannot create a task with empty task title
+
 ## Input
 
 * Test case 1.7
@@ -103,6 +113,8 @@ Cannot register with empty fields
 * message "Title cannot be empty" shows
 
 # Test case 1.9 Create new task
+
+Creating a new task
 
 ## Input
 
@@ -117,6 +129,8 @@ Cannot register with empty fields
 
 # Test case 2.0 Many tasks
 
+List a tasks
+
 ## Input
 
 * Test case 1.9
@@ -130,6 +144,8 @@ Cannot register with empty fields
 
 # Test case 2.1 Show Task
 
+Show details of a task
+
 ## Input
 
 * Test case 1.6
@@ -142,6 +158,8 @@ Cannot register with empty fields
 
 # Test case 2.2 Edit task
 
+Edit a task
+
 ## Input
 
 * Test case 1.6
@@ -152,6 +170,8 @@ Cannot register with empty fields
 * A form is shown where the user can edit the task
 
 # Test case 2.3 Delete task
+
+Delete a task
 
 ## Input
 
@@ -165,6 +185,8 @@ Cannot register with empty fields
 
 # Test case 2.4 Finish a task
 
+Mark task as finished
+
 ## Input
 
 * Test case 1.6
@@ -177,6 +199,8 @@ Cannot register with empty fields
 
 # Test case 2.5 Unfinish a task
 
+Unmark task as finished
+
 * Test case 1.6
 * Click "Unfinish" under a task
 
@@ -184,3 +208,32 @@ Cannot register with empty fields
 
 * List of tasks is shown
 * Unfinished task is in the "Unfinished" side
+
+# Test case 2.6 login with wring user information
+
+Cannot login with wrong information
+
+## Input 
+
+* Test case 1.1
+* enter a random username
+* enter a random password
+
+## Output
+
+* Login form shows
+* Message  "Wrong login information" shows
+
+#Test case 2.7 Logout
+
+Loggin out
+
+## Input
+
+* Test case 1.6
+* Click "Logout"
+
+## Output
+
+* Login form is shown
+* User is logged out
