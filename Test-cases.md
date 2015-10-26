@@ -209,7 +209,7 @@ Unmark task as finished
 * List of tasks is shown
 * Unfinished task is in the "Unfinished" side
 
-# Test case 2.6 login with wring user information
+# Test case 2.6 login with wrong user information
 
 Cannot login with wrong information
 
