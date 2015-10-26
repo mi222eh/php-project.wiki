@@ -10,7 +10,7 @@ Navigation to site.
 
 * Form for login
 
-#Test case 1.2 Navigation to register
+# Test case 1.2 Navigation to register
 
 Register form
 
@@ -51,18 +51,42 @@ Cannot register with empty fields
 * Message "Passwords do not match" message shows
 * The name is filled in
 
-# Test Case 1.5 Register new user
+# Test case 1.5 Register new user
 
-# Input
+## Input
 
 * Test case 1.2
 * Enter a valid name
 * Enter valid passwords
 * Click "Register"
 
-# Output
+## Output
 
 * Login page shows
 * Name is filled in
 * message "Username registered" shows
 
+# Test case 1.6 Login
+
+## Input
+
+* Test case 1.1
+* Enter a valid name
+* Enter a valid password
+
+## Output
+
+* A list of tasks is presented
+* Logout form shows
+* An option "New task" shows
+
+#Test case 1.7 Show create new task
+
+## Input
+
+* Test case 1.6
+* Click "New task"
+
+## Output
+
+* Shows a form to create a new task
