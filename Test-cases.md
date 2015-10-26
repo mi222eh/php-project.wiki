@@ -36,3 +36,33 @@ Cannot register with empty fields
 
 * Error message "Username must be at least three characters long" and "Password must be at least six characters long" shows
 * Register form shows
+
+# Test case 1.4 Register with passwords not matching
+
+## Input
+
+* Test case 1.2
+* Enter a valid name
+* Enter a valid password (leave the repeat empty)
+* Click "Register" button
+
+## Output
+
+* Message "Passwords do not match" message shows
+* The name is filled in
+
+# Test Case 1.5 Register new user
+
+# Input
+
+* Test case 1.2
+* Enter a valid name
+* Enter valid passwords
+* Click "Register"
+
+# Output
+
+* Login page shows
+* Name is filled in
+* message "Username registered" shows
+
